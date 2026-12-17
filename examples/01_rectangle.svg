@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" fill="#F8FAFC" />
+  <rect x="230" y="190" width="340" height="220" rx="24" ry="24" id="main_rectangle" fill="#A78BFA" stroke="#312E81" stroke-width="4" opacity="0.96" transform="translate(15 -8) rotate(27 400 300) translate(400 300) scale(1.06 0.95) translate(-400 -300)" />
+</svg>

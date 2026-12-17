@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" fill="#F8FAFC" />
+  <path d="M 150 340 L 220 170 C 300 50, 510 95, 600 270 Q 650 490, 290 460 Z" stroke-dasharray="8,6" stroke-linecap="round" stroke-linejoin="round" id="bezier_contour" fill="#C4B5FD" stroke="#4338CA" stroke-width="5" />
+</svg>

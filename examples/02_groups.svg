@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" fill="#F8FAFC" />
+  <g id="root_group" transform="translate(400 300) rotate(13)">
+    <rect x="-120" y="-120" width="240" height="240" rx="16" ry="16" id="square_1" fill="none" stroke="#2563EB" stroke-width="4" opacity="0.94" />
+    <circle cx="0" cy="0" r="85" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" opacity="0.48" />
+    <g id="nested_group_1" transform="translate(26 10.4) rotate(18) scale(0.7 0.7)">
+      <rect x="-120" y="-120" width="240" height="240" rx="16" ry="16" id="square_2" fill="none" stroke="#7C3AED" stroke-width="4" opacity="0.94" />
+      <circle cx="0" cy="0" r="85" fill="#F5D0FE" stroke="#A855F7" stroke-width="2" opacity="0.48" />
+      <g id="nested_group_2" transform="translate(26 10.4) rotate(18) scale(0.7 0.7)">
+        <rect x="-120" y="-120" width="240" height="240" rx="16" ry="16" id="square_3" fill="none" stroke="#2563EB" stroke-width="4" opacity="0.94" />
+        <circle cx="0" cy="0" r="85" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" opacity="0.48" />
+        <g id="nested_group_3" transform="translate(26 10.4) rotate(18) scale(0.7 0.7)">
+          <rect x="-120" y="-120" width="240" height="240" rx="16" ry="16" id="square_4" fill="none" stroke="#7C3AED" stroke-width="4" opacity="0.94" />
+          <circle cx="0" cy="0" r="85" fill="#F5D0FE" stroke="#A855F7" stroke-width="2" opacity="0.48" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+4
+800
+600
+12
+38
+32
+#FEF3C7
+#C084FC
+#6366F1
+04_rosette_variant3.svg
+0
